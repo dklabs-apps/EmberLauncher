@@ -6,7 +6,7 @@
 
 <p align="center">Organize seus apps em gavetas e pastas e personalize a tela inicial do Android com o launcher da DKLabs.</p>
 
-<p align="center"><strong>2.2.0 Pé de Moleque</strong> · Android 8.0 ou superior</p>
+<p align="center"><strong>3.0 Pé de Moleque</strong> · Android 8.0 ou superior</p>
 
 ![A marca EmberLauncher ao lado de duas telas do app com gavetas, relógio e widgets.](docs/emberlauncher/arte-destaque-1024x500.png)
 
@@ -45,12 +45,12 @@ Em um aparelho com Android 8.0 ou superior, abra o arquivo APK do EmberLauncher 
 
 Se você for desinstalar o EmberLauncher ou trocar de aparelho, guarde o JSON fora do app. Após instalar o APK, restaure o backup e configure novamente as imagens e os widgets.
 
-## Sobre a versão 2.2.0
+## Sobre a versão 3.0
 
 | Campo | Detalhe |
 | --- | --- |
-| Versão | 2.2.0 Pé de Moleque |
-| Código de versão | 9 |
+| Versão | 3.0 Pé de Moleque |
+| Código de versão | 11 |
 | Pacote Android | `com.dklabs.emberlauncher` |
 | Android mínimo | Android 8.0 (API 26) |
 | Android alvo | Android 16 (API 36) |
