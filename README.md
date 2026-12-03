@@ -31,6 +31,10 @@
   <img src="docs/emberlauncher/05-backup.png" width="224" alt="Menu de backup com as opções de salvar e restaurar a organização das gavetas e dos cartões.">
 </p>
 
+## Instalação via APK
+
+Em um aparelho com Android 8.0 ou superior, abra o arquivo APK do EmberLauncher e confirme a instalação. Se o Android solicitar permissão, autorize a instalação pelo app que abriu o arquivo.
+
 ## Primeiros passos
 
 1. Abra o EmberLauncher e deslize o bloco inferior da tela de widgets para cima.
@@ -38,6 +42,8 @@
 3. Em **Todos os apps**, toque em um cartão para abrir o app. Segure e solte para ver o menu de ações. Os atalhos desse menu dependem dos apps instalados e ficam disponíveis quando o EmberLauncher é a tela inicial padrão.
 4. Arraste um cartão sobre outro para criar uma pasta. Você pode encontrá-la pela busca e usar **Desfazer** após mover um app.
 5. Em **Sistema → Configurações → Backup da organização**, salve um arquivo JSON. Para recuperar suas configurações, escolha **Restaurar backup**, selecione o arquivo e confirme a restauração.
+
+Se você for desinstalar o EmberLauncher ou trocar de aparelho, guarde o JSON fora do app. Após instalar o APK, restaure o backup e configure novamente as imagens e os widgets.
 
 ## Sobre a versão 2.2.0
 
@@ -48,9 +54,6 @@
 | Pacote Android | `com.dklabs.emberlauncher` |
 | Android mínimo | Android 8.0 (API 26) |
 | Android alvo | Android 16 (API 36) |
-| Ficha do Google Play | Português (Brasil) · Personalização |
-
-O kit de publicação fornece o Android App Bundle (AAB) assinado para envio ao Play Console, os textos e artes da ficha e o roteiro de teste. Na faixa de teste interno, confira a abertura de apps, a criação de pastas, a busca e o fluxo de backup e restauração.
 
 ## Privacidade
 
