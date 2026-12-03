@@ -33,15 +33,11 @@
 
 ## Primeiros passos
 
-A versão 2.2.0 foi preparada para o Google Play. Se você recebeu um convite para participar do teste interno, use o link de adesão para instalar o app.
-
 1. Abra o EmberLauncher e deslize o bloco inferior da tela de widgets para cima.
 2. Abra **Sistema → Configurações → Tela inicial padrão** e selecione **EmberLauncher**.
 3. Em **Todos os apps**, toque em um cartão para abrir o app. Segure e solte para ver o menu de ações. Os atalhos desse menu dependem dos apps instalados e ficam disponíveis quando o EmberLauncher é a tela inicial padrão.
 4. Arraste um cartão sobre outro para criar uma pasta. Você pode encontrá-la pela busca e usar **Desfazer** após mover um app.
 5. Em **Sistema → Configurações → Backup da organização**, salve um arquivo JSON. Para recuperar suas configurações, escolha **Restaurar backup**, selecione o arquivo e confirme a restauração.
-
-Se você usa o APK de desenvolvimento e vai migrar para a versão do Google Play, exporte o JSON para Downloads antes de desinstalar o APK. A assinatura é diferente. Após a instalação pelo Google Play, restaure o backup e configure novamente as imagens e os widgets no aparelho.
 
 ## Sobre a versão 2.2.0
 
